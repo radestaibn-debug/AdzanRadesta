@@ -18,6 +18,7 @@ jobs:
           if [ -f AdzanMaps_src.zip ]; then
             unzip -o AdzanMaps_src.zip
           fi
+          sed -i 's/padding(top = 4.dp, horizontal = 4.dp)/padding(start = 4.dp, top = 4.dp, end = 4.dp)/' app/src/main/java/com/adzanmaps/app/ui/screens/ScheduleScreen.kt
           ls -la
 
       - name: Set up JDK 17
